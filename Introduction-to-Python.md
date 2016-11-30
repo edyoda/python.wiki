@@ -30,6 +30,23 @@ None of string operation will mutate the actual string but return new string
 To see do 
 >>> help(str)
 
+###endswith & startswith
+
+>>> s.endswith('world')
+True
+>>> s = 'www.zekelabs.com'
+>>> s.ends('.com')
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AttributeError: 'str' object has no attribute 'ends'
+>>> s.endswith('.com')
+True
+>>> s.endswith('.in')
+False
+>>> s.startswith('www')
+True
+
+
 ###Difference between find & index
 * find - Pattern may or may not be present 
 
@@ -63,4 +80,48 @@ ValueError: substring not found
 >>> s.format(percent=20,name="Das")
 'Hi, Mr Das. Congrats you got 20% hike'
 >>> 
+
+<type 'str'>
+>>> 
+>>> 
+>>> d = 121212
+>>> type(s)
+<type 'str'>
+>>> type(d)
+<type 'int'>
+>>> 
+>>> 
+>>> 
+>>> s
+'12121331'
+>>> 
+>>> 
+>>> d = raw_input('User Data')
+User Data
+>>> 
+>>> 
+>>> d = raw_input('User Data : ')
+User Data : 76876786
+>>> d
+'76876786'
+>>> type(d)
+<type 'str'>
+>>> 
+>>> s.isdigit()
+True
+>>> d = raw_input('User Data : ')
+User Data : 120391023r
+>>> s.isdigit()
+True
+>>> d.isdigit()
+False
+>>> 
+>>> 
+>>> d = raw_input('User Data : ')
+User Data : 4234234
+>>> d.isdigit()
+True
+>>> d.isalpha()
+False
+>>> d.isalnum()
 
