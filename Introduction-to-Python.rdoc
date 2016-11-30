@@ -69,16 +69,16 @@ ValueError: substring not found
 >>> s.rfind('.')
 
 ###format
->>> s = "Hi, Mr {name}. Congrats you got {percent}% hike"
->>> s
-'Hi, Mr {name}. Congrats you got {percent}% hike'
->>> s.format(name="Khan", percent=200)
-'Hi, Mr Khan. Congrats you got 200% hike'
->>> 
->>> s.format(name="Das", percent=20)
-'Hi, Mr Das. Congrats you got 20% hike'
->>> s.format(percent=20,name="Das")
-'Hi, Mr Das. Congrats you got 20% hike'
+(({>>> s = "Hi, Mr {name}. Congrats you got {percent}% hike"}))
+(({>>> s}))
+(({'Hi, Mr {name}. Congrats you got {percent}% hike'}))
+(({>>> s.format(name="Khan", percent=200)}))
+(({'Hi, Mr Khan. Congrats you got 200% hike'}))
+(({>>> }))
+(({>>> s.format(name="Das", percent=20)}))
+(({'Hi, Mr Das. Congrats you got 20% hike'}))
+(({>>> s.format(percent=20,name="Das")}))
+(({'Hi, Mr Das. Congrats you got 20% hike'}))
 
 
 
