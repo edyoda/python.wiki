@@ -81,47 +81,47 @@ ValueError: substring not found
 'Hi, Mr Das. Congrats you got 20% hike'
 >>> 
 
-<type 'str'>
->>> 
->>> 
->>> d = 121212
->>> type(s)
-<type 'str'>
->>> type(d)
-<type 'int'>
->>> 
->>> 
->>> 
->>> s
-'12121331'
->>> 
->>> 
->>> d = raw_input('User Data')
-User Data
->>> 
->>> 
->>> d = raw_input('User Data : ')
-User Data : 76876786
->>> d
-'76876786'
->>> type(d)
-<type 'str'>
->>> 
->>> s.isdigit()
-True
->>> d = raw_input('User Data : ')
-User Data : 120391023r
->>> s.isdigit()
-True
->>> d.isdigit()
-False
->>> 
->>> 
->>> d = raw_input('User Data : ')
-User Data : 4234234
->>> d.isdigit()
-True
->>> d.isalpha()
-False
->>> d.isalnum()
+`<type 'str'>`
+`>>> `
+`>>> `
+`>>> d = 121212`
+`>>> type(s)`
+`<type 'str'>`
+`>>> type(d)`
+`<type 'int'>`
+`>>> `
+`>>> `
+`>>> `
+`>>> s`
+`'12121331'`
+`>>> `
+`>>> `
+`>>> d = raw_input('User Data')`
+`User Data`
+`>>> `
+`>>> `
+`>>> d = raw_input('User Data : ')`
+`User Data : 76876786`
+`>>> d`
+`'76876786'`
+`>>> type(d)`
+`<type 'str'>`
+`>>> `
+`>>> s.isdigit()`
+`True`
+`>>> d = raw_input('User Data : ')`
+`User Data : 120391023r`
+`>>> s.isdigit()`
+`True`
+`>>> d.isdigit()`
+`False`
+`>>> `
+`>>> `
+`>>> d = raw_input('User Data : ')`
+`User Data : 4234234`
+`>>> d.isdigit()`
+`True`
+`>>> d.isalpha()`
+`False`
+`>>> d.isalnum()`
 
