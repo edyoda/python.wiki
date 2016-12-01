@@ -1,5 +1,172 @@
 
-##why Python ?
+##Important Aspects of Python
+* Dynamically Typed Language - The type of the variable is identified based on the value assigned to it.
+* Automatic Memory Management - No need of programmer to worry about memory allocation & free
+ 
+
+##The 'is' operator
+* This will return true if both the variables are referring to same memory
+* For numbers less than 255 will exhibit true
+>>> a = 5
+>>> b = 5
+>>> a is b
+True
+>>> a = 1000
+>>> b = 1000
+>>> a is b
+False
+* Smaller length string will show this behaviour
+
+###Garbage Collector in Python
+* Python's GC finds out all the objects in the memory which have zero reference count & deletes it.
+* a = 5, a piece of memory is alloccated for 5 & a refers to 5. The object memory which holds 5 contains - ref-count, data-type & data.
+
+###Math Library
+>>> import math
+>>> 
+>>> math.cos(10)
+-0.8390715290764524
+>>> math.cos(90)
+-0.4480736161291701
+>>> 
+>>> 
+>>> 
+>>> math.floor(3.7)
+3.0
+>>> help(math)
+
+>>> math.factorial(5)
+
+>>> s.count(' ')
+2
+>>> s = 'This is good odd'
+>>> 
+>>> s.count('od')
+2
+>>> 
+>>> 
+>>> s.find('od')
+10
+>>> s.find('is')
+2
+>>> s = 'this is a nice is ssd idid  sisi'
+>>> s.count('is')
+4
+>>> s.find('is')
+2
+>>> s.find('is',3)
+5
+>>> s.find('is',6)
+15
+>>> s.find('is',16)
+29
+>>> 
+>>> 
+>>> 
+>>> 
+>>> s.find('iskk',16)
+-1
+>>> t = 'goog god great'
+>>> s + t
+'this is a nice is ssd idid  sisigoog god great'
+>>> s
+'this is a nice is ssd idid  sisi'
+>>> url = 'www.google.com'
+>>> url
+'www.google.com'
+>>> 
+>>> 
+>>> 
+>>> url.endswith('com')
+True
+>>> url.endswith('net')
+False
+>>> url.startswith('net')
+False
+>>> url.startswith('www')
+True
+>>> s = '2121212'
+>>> s.isdigit()
+True
+>>> s = '2121212j'
+>>> 
+>>> 
+>>> s.isdigit()
+False
+>>> s.isalnum()
+True
+>>> s.isalpha()
+False
+>>> 
+>>> 
+>>> s = 'this is good. isnt it?'
+>>> s.replace('is','this')
+'ththis this good. thisnt it?'
+>>> s
+'this is good. isnt it?'
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> s.find('is')
+2
+>>> s.rfind('is')
+14
+>>> s.rindex('is')
+14
+>>> s = 'awantikdas@gmail.com'
+>>> s.split('@')
+['awantikdas', 'gmail.com']
+>>> s.partition('@')
+('awantikdas', '@', 'gmail.com')
+>>> s = 'awantikdas@gmail@com'
+>>> 
+>>> s.split('@')
+['awantikdas', 'gmail', 'com']
+>>> s.partition('@')
+('awantikdas', '@', 'gmail@com')
+>>> 
+>>> 
+>>> s = '22.34'
+>>> s.partiition('.')
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AttributeError: 'str' object has no attribute 'partiition'
+>>> s.partition('.')
+('22', '.', '34')
+>>> f,p,m =s.partition('.')
+>>> f.isdigit() and m.isdigit()
+True
+>>> s = '22.34.8'
+>>> f,p,m =s.partition('.')
+>>> f.isdigit() and m.isdigit()
+False
+>>> m
+'34.8'
+>>> s = ' ddsds   s sdsd  \n'
+>>> s.strip()
+'ddsds   s sdsd'
+>>> s.replace(' ','')
+'ddsdsssdsd\n'
+>>> s
+' ddsds   s sdsd  \n'
+>>> s = s.replace(' ','')
+>>> s
+'ddsdsssdsd\n'
+>>> 
+>>> s = '{name} is great {}% hike'
+>>> s = '{name} is great {percent}% hike'
+>>> 
+>>> 
+>>> s.format(percent=20,name='awantik')
+'awantik is great 20% hike'
+>>> s.format(percent=30,name='Great')
+'Great is great 30% hike'
+>>> help(format)
+
 
 
 ##Strings
