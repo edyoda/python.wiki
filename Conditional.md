@@ -7,8 +7,6 @@ else:
     print 'Not 10'
 
 
-'''
-'''
 data = raw_input('Enter data ')
 print type(data) 
 
