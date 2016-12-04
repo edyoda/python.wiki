@@ -69,4 +69,19 @@
 'it love i and country my is this'
 
 
-
+>>>
+>>> s = 'ssdkajskajs dfdf'
+>>> len(s)
+16
+>>> l = [1,2,3,77,99,44]
+>>> len(l)
+6
+>>> l = [1,2,3,4,5,5555]
+>>> sum(l)
+5570
+>>> max(l)
+5555
+>>> min(l)
+1
+>>> l = ['hello world','good guy']
+>>> len(l[0])
