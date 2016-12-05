@@ -26,10 +26,10 @@ while x < 4:
 print("x is", x)
 * What will be displayed when the following code is executed?
 
-    number = 6
-    while number > 0:
-        number -= 3
-        print(number, end = ' ')
+`    number = 6`
+    `while number > 0:`
+        `number -= 3`
+        `print(number, end = ' ')`
 * Write a Python program which iterates the integers from 1 to 50. For multiples of three print "Fizz" instead of the number and for the multiples of five print "Buzz". For numbers which are multiples of both three and five print "FizzBuzz".
 Sample Output : 
 fizzbuzz
