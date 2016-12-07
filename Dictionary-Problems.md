@@ -1,0 +1,2 @@
+* Create a dictionary with student name & marks. Marks will be in list format. Find topper. Print name of all students vs total marks
+* Dictionary of name & age.  Swap values as keys & keys as values. Age becomes key, and value is all the names of that age. 
