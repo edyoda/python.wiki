@@ -17,17 +17,27 @@
 * Another domain, which is seeing lot of influx is Data Science & Machine Learning. 2017 has seen just a drop in ocean for Machine Learning. Python has off late getting default programming language for machine learning. Mostly, because most of machine learning libraries are written using Python.
 * Python runs on anything & everything. Embedded system software development & debugging uses Python extensively.
 
-### Highlights of Python Programming ( 10 mins )
+### Interpreted vs Compiled Language (5 mins)
+* Interpreted language executes line by line making development easier & faster. Makes it platform independent
+* Compiled language goes first stage of compilation & thus creating an intermediate image (platform specific). This platform specific binary gets executed.
+
+### Highlights of Python Programming ( 15 mins )
 * Dynamically Typed Programming Language.
 * Extensive code re-usability. 
 * Automatic Memory Management - Don't worry about memory leaks - allocation or free
 * In-built libraries to make scale-able & production ready systems.
+* Interpreted Programming Language.
 * Popular versions - Python 2.7 or Python 3.6
 
 ### Difference between Python 2.7 & 3.6 ( 5 mins ) 
+* With minor difference from usage perspective like print, very minimal things have changes
+* Python 2.7 is currently used by lot of industry. But it doesn't have lot of cutting edge things that Python 3.6 have.
+* Older libraries are mostly ported to Python 3.x.
+* In a nutshell, Learn using anyone. But, make sure you know minimal differences in both.
 
-### Setting up Development Environment on Windows/Mac/Linux ( 15 mins )
+### Setting up Development Environment on Windows/Mac/Linux ( 20 mins )
 * Link - https://www.continuum.io/downloads ( Choose Python version 3.6 )
 * This installs Anaconda ( a Python IDE & Library provider ) 
 * On your powershell or command-prompt, type 'jupyter notebook'
 * This should open a new window/tab with Jupyter Notebook scree.
+* Spyder IDE
