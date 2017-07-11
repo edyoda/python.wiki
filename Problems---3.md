@@ -1,7 +1,7 @@
 1. Write a function called notused that takes a list of words as its single parameter, and returns a set
 containing the letters of the English alphabet that are not used by any of the words in the input list. Your
 function must use sets. Here is an example of how your function should work:
->>> notused([ "Dog", "pony", "elephant", "Tiger", "onyx", "Zebu" ])
+-> notused([ "Dog", "pony", "elephant", "Tiger", "onyx", "Zebu" ])
 set(['c', 'f', 'k', 'j', 'm', 'q', 's', 'w', 'v'])
 Hint: you can use the following set in your solution:
 all_letters = set("abcdefghijklmnopqrstuvwxyz")
@@ -126,9 +126,9 @@ otherwise. Note that siblings or twins must have the same mother and the same fa
 9. You are given dictionaries D1 and D2 where each key is a string representing a name and each value is a
 set of phone numbers. Write a function to merge D1 and D2 into a single dictionary D. D should contain all
 the information in both D1 and D2. As an example,
->>> D1 = {'Joe':set(['555-1111','555-2222']), 'Jane':set(['555-3333'])}
->>> D2 = {'Joe':set(['555-2222','555-4444']), 'Kate':set(['555-6666'])}
->>> merge_dict(D1,D2)
+-> D1 = {'Joe':set(['555-1111','555-2222']), 'Jane':set(['555-3333'])}
+-> D2 = {'Joe':set(['555-2222','555-4444']), 'Kate':set(['555-6666'])}
+-> merge_dict(D1,D2)
 {'Joe':set(['555-1111','555-2222','555-4444']), 'Jane':set(['555-3333']),\
 ... 'Kate':set(['555-6666']) }
 
@@ -143,10 +143,10 @@ where we can assume (x0,y0) is the lower left corner of the rectangle and (x1,y1
 corner of the rectangle. Your problem is to write a Rectangle class method called inside that takes an
 x and y coordinate of a point and returns True if (x,y) is inside the rectangle and False otherwise. For
 example
->>> r1 = Rectangle( 1, 3, 5, 10 )
->>> r1.inside( 2, 7 )
+-> r1 = Rectangle( 1, 3, 5, 10 )
+-> r1.inside( 2, 7 )
 True
->>> r1.inside( 6, 7 )
+-> r1.inside( 6, 7 )
 False
 4
 
@@ -155,15 +155,15 @@ courses taken (list of strings), and major (a string). Write the Python code tha
 including just the following methods
 (a) An initializer having as parameters only the name and the id. This should initialize the list of courses
 to empty and the major to "Undeclared". An example use of this method would be
->>> p = Student( "Chris Student", "123454321" )
+-> p = Student( "Chris Student", "123454321" )
 (b) A method called "add_courses" to add a list of courses to the courses that the student takes. For
 example, the following should add three courses to Chris Student.
->>> p.add_courses( [ "CSCI1100", "BASK4010", "GEOL1320" ] )
+-> p.add_courses( [ "CSCI1100", "BASK4010", "GEOL1320" ] )
 (c) A method called common_courses that returns a list continains the courses two students have taken
 in common:
->>> q = Student( "Bilbo Baggins", "545454545" )
->>> q.add_courses( [ "MATH1240", "CSCI1100", "HIST2010", "BASK4010" ] )
->>> print q.common_courses(p)
+-> q = Student( "Bilbo Baggins", "545454545" )
+-> q.add_courses( [ "MATH1240", "CSCI1100", "HIST2010", "BASK4010" ] )
+-> print q.common_courses(p)
 [ "CSCI1100", "BASK4010" ]
 
 12. Using the Student methods and attributes from the previous question, suppose you are given a list of
@@ -306,10 +306,10 @@ self.y1 = v1
 self.points = [] # See part (b)
 (a) Write a Rectangle class method called contains that determines if a location represented by an x
 and a y value is inside the rectangle. For example
->>> r = Rectangle( 1, 3, 7, 10 )
->>> r.contains( 1, 4)
+-> r = Rectangle( 1, 3, 7, 10 )
+-> r.contains( 1, 4)
 True
->>> r.contains( 2,11)
+-> r.contains( 2,11)
 False
 (b) Suppose there is a class
 class Point(object):
