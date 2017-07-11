@@ -184,16 +184,16 @@ that contains k or fewer values, ordered. If there are k values already in this 
 the last value, the function should not do anything.
 
 14. What is the output of the following two code segments?
-# Part A
+- Part A
 dt = { 1: [ 'mom', 'dad'], 'hi': [1, 3, 5 ]}
 print len(dt)
 print dt[1][0]
 dt['hi'].append(3)
 dt[1][0] = 'gran'
 print dt[1]
-# Part B
+- Part B
 5
-# Remember that pop() removes and returns the last value from the list.
+- Remember that pop() removes and returns the last value from the list.
 LP = [2, 3, 5, 7]
 LC = [4, 6, 8, 9]
 nums = dict()
@@ -237,12 +237,12 @@ else:
 high = mid
 return low
 Show the output for the following three calls:
-# (a)
+- (a)
 print binary_search( 11.6, [1, 6, 8.5, 11.6, 15, 25, 32 ] )
-# (b)
+- (b)
 print binary_search( 11.6, [1, 6, 8.5, 11.6, 15, 25, 32 ] )
 6
-# (c)
+- (c)
 print binary_search( 75, [1, 6, 8.5, 11.6, 15, 25, 32 ] )
 
 17. Given a dictionary that associates the names of states with a list of the names of (some of the) cities that
@@ -283,7 +283,7 @@ self.radius = r0
 self.dx = dx0
 self.dy = dy0
 def pops_pigs( self, pig_list ):
-# You have to write this part
+- You have to write this part
 Write Bird method pops_pigs that “pops” all pigs that intersect the bird. The pigs are Pig objects in
 the list pig_list. The function should output the names of the pigs popped, remove all popped pigs from
 the list of pigs, and return True if at least one pig is popped (and False otherwise). For example, suppose
@@ -299,11 +299,11 @@ and the list of pigs at the end of the function should only contain Porky and Th
 19. Consider the following definition of a Rectangle class:
 class Rectangle(object):
 def __init__( self, u0, v0, u1, v1 ):
-self.x0 = u0 # x0 and y0 form the lower left corner of the rectangle
+self.x0 = u0 - x0 and y0 form the lower left corner of the rectangle
 self.y0 = v0
-self.x1 = u1 # x1 and y1 form the upper right corner of the rectangle
+self.x1 = u1 - x1 and y1 form the upper right corner of the rectangle
 self.y1 = v1
-self.points = [] # See part (b)
+self.points = [] - See part (b)
 (a) Write a Rectangle class method called contains that determines if a location represented by an x
 and a y value is inside the rectangle. For example
 -> r = Rectangle( 1, 3, 7, 10 )
